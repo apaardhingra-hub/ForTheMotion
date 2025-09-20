@@ -1,0 +1,67 @@
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #ffe8e8; /* A soft, romantic pink */
+    color: #4a235a; /* A deep plum color */
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #f7cac9; /* A light pink */
+    color: #4a235a;
+    text-align: center;
+    padding: 3rem 0;
+    border-bottom: 5px solid #ff6961; /* A pop of red */
+}
+
+header h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: #fff;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: #ff6961;
+    border-bottom: 2px dashed #f08080; /* A dashed line for a quirky feel */
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+h3 {
+    color: #4a235a;
+    margin-top: 0;
+}
+
+.reasons ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.reasons li {
+    margin-bottom: 1.5rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background-color: #f7cac9;
+    color: #4a235a;
+    margin-top: 2rem;
+}
